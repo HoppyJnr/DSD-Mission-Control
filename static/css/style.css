@@ -1,0 +1,46 @@
+body{
+    margin:0;
+    background:#101317;
+    color:white;
+    font-family:Segoe UI;
+}
+
+.sidebar{
+    position:fixed;
+    left:0;
+    top:0;
+    width:230px;
+    height:100vh;
+    background:#171b21;
+    padding:20px;
+}
+
+.sidebar h2{
+    color:#4ec9ff;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:12px;
+    border-radius:6px;
+    margin-bottom:6px;
+}
+
+.sidebar a:hover{
+    background:#2b323d;
+}
+
+.main{
+    margin-left:270px;
+    padding:30px;
+}
+
+.card{
+    background:#1d232c;
+    padding:20px;
+    border-radius:10px;
+    margin-bottom:20px;
+    box-shadow:0 0 10px rgba(0,0,0,.3);
+}

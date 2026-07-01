@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>DSD Mission Control</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>MISSION CONTROL</h2>
+
+<a href="/">Dashboard</a>
+<a href="#">Radios</a>
+<a href="#">Talkgroups</a>
+<a href="#">Sites</a>
+<a href="#">Frequencies</a>
+<a href="#">History</a>
+<a href="#">Settings</a>
+
+</div>
+
+<div class="main">
+
+{% block content %}
+{% endblock %}
+
+</div>
+
+</body>
+</html>
